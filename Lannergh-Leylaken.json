@@ -1,0 +1,69 @@
+{
+    "System Name": "Lannergh Leylaken",
+    "Birth Year": 2005,
+    "Collective Names": ["Lyra", "Leylaken", "Leylak"],
+    "Aliases": ["CatgirlInaChally2", "ChallyCat", "Catgirl", "Chally"],
+    "Collective Pronouns": ["She/Her", "It/Its"],
+    "Collective Identities": ["Transfem", "Therian", "Sapphic"],
+    "Collective Theriotype": "Mixed, overall canine",
+    "Region Of Origin": "Cornwall, British Isles",
+    "Interests": {
+        "Militaria": [
+            "Armoured fighting vehicles", "Firearms", "Pre-industrial arms and armour", "Milsims",
+         "Combat aviation", "Military history (especially underappreciated/underexplored", "Combat flight sims"
+        ],
+        "STEM": {
+            "Computing": [
+                "Gamedev", "Cyber Security", "Graphics programming",
+             "Procedural generation", "Simulation", "Broad base knowledge"
+            ],
+            "Physics": ["Spaceflight", "Astrophysics", "Nuclear", "Broad base knowledge", "Misc"],
+            "Engineering": ["Spaceflight", "High power electrical", "Nuclear", "Military", "Materials science"],
+            "Maths": ["Broad base knowledge", "Linear Algebra", "Calculus", "Geometry", "Kinematics", "Statistics"],
+            "Chemistry": "Broad base knowledge",
+            "Biology": ["Spec bio", "Ecology", "First Aid medicine", "Horitculture", "Broad base knowledge", "Misc"]
+        },
+        "Arts": {
+            "Gamedev": ["Game design", "Systems design", "Sound design", "Game music", "Graphics"],
+            "Music": [
+                "Music theory", "Game music", "Jazz", "Metal", 
+                "Math rock/metal/prog/jazz", "Folk/traditional", "Western Classical", "Hip hop (looking to get more into)", 
+                "Misc non-western music", "Misc non-western fusion", "EDM (especially hyperpop)"
+            ],
+            "Misc": ""
+        },
+        "Crafts": ["Woodworking", "Blacksmithing", "Machining", "Survivalism", "Horticulture"],
+        "Humanities": [
+            "Leftist politics & analysis", "Intersectional Feminism", "Game design sociology", "Religion (esp. Judaism)",
+         "Ethnicity and culture", "Linguistics", "Worldbuilding sociology", "Conlanging"
+        ],
+        "Activities/hobbies": ["HEMA longsword fencing", "Cycling", "Orienteering", "Hiking", "Airsoft", "Bouldering"]
+    },
+    "Headmates": {
+        "Lyra": {
+            "Pronouns": ["Collective", "Paw/Paws"],
+            "Theriotype/s": "Norwegian Forest Cat",
+            "About": "Our Original. Co-host with Eythinen."
+        },
+        "Eythinen": {
+            "Pronouns": "Collective",
+            "Theriotype/s": ["Eurasian Grey Wolf", "Coyote"],
+            "About": "Co-host with Lyra. Strongly tied to our celtic identity. More invested in HEMA and pre-industrial weaponry. Sometimes slips into accents different to our default: Cornish, Scottish, Yorkshire. Sometimes non-speaking."
+        },
+        "Amber": {
+            "Pronouns": ["Collective", "Pup/Pups"],
+            "Theriotype/s": ["Border Collie", "Husky", "Malamute", "Fox"],
+            "About": "Age regressor. Petspace. Typing and vocal quirks, sometimes non-speaking or semi-speaking."
+        },
+        "Serafina": {
+            "Pronouns": "Collective",
+            "Theriotype/s": "Catlike Dragon",
+            "About": "Speaks in a more 'posh' accent. More invested in our aviation interests."
+        },
+        "Sable": {
+            "Pronouns": "Collective",
+            "Theriotype/s": "Hyena",
+            "About": "Enjoys violence, especially graphic. Laments our body not having her 4500N bite force."
+        }
+    }
+}
