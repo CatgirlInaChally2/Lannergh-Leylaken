@@ -5,12 +5,12 @@
     "Aliases": ["CatgirlInaChally2", "ChallyCat", "Catgirl", "Chally"],
     "Collective Pronouns": ["She/Her", "It/Its"],
     "Collective Identities": ["Transfem", "Therian", "Sapphic"],
-    "Collective Theriotype": "Mixed, overall canine",
+    "Collective Theriotype": "Mixed, overall canine biassed towards wolf.",
     "Region Of Origin": "Cornwall, British Isles",
     "Interests": {
         "Militaria": [
             "Armoured fighting vehicles", "Firearms", "Pre-industrial arms and armour", "Milsims",
-         "Combat aviation", "Military history (especially underappreciated/underexplored", "Combat flight sims"
+         "Combat aviation", "Military history (especially underappreciated/underexplored)", "Combat flight sims"
         ],
         "STEM": {
             "Computing": [
@@ -40,30 +40,62 @@
         "Activities/hobbies": ["HEMA longsword fencing", "Cycling", "Orienteering", "Hiking", "Airsoft", "Bouldering"]
     },
     "Headmates": {
-        "Lyra": {
-            "Pronouns": ["Collective", "Paw/Paws"],
-            "Theriotype/s": "Norwegian Forest Cat",
-            "About": "Our Original. Co-host with Eythinen."
+        "Endogenic":
+        {
+            "Lyra": {
+                "Pronouns": ["Collective", "Paw/Paws"],
+                "Theriotype/s": ["Norwegian Forest Cat", "Domestic rabbit"],
+                "About": "Our Original. Co-host with Eythinen."
+            },
+            "Eythinen": {
+                "Pronouns": "Collective",
+                "Theriotype/s": ["Eurasian Grey Wolf", "Coyote"],
+                "About": "Co-host with Lyra. Strongly tied to our celtic identity. More invested in HEMA and pre-industrial weaponry. Sometimes slips into accents different to our default: Cornish, Scottish, Yorkshire. Sometimes non-speaking."
+            },
+            "Amber": {
+                 "Pronouns": ["Collective", "Pup/Pups"],
+                "Theriotype/s": ["Border Collie", "Husky", "Malamute", "Fox"],
+                "About": "Age regressor. Petspace. Typing and vocal quirks, sometimes non-speaking or semi-speaking."
+            },
+            "Serafina": {
+                "Pronouns": "Collective",
+                "Theriotype/s": 
+                {
+                    "Catlike Dragon of multiple specbio'd forms": 
+                    [
+                        "Arboreal archosaur from a seedworld of primarily Lagerpetids.",
+                        "Maritime archosaur from a seedworld of primarily Lagerpetids.",
+                        "Arboreal marsupial subject to similar evolutionary pressures as archosaur dragons."
+                    ]
+                },
+                "About": "Speaks in a more 'posh' accent. More invested in our aviation interests."
+            },
+            "Sable": {
+                "Pronouns": "Collective",
+                "Theriotype/s": ["Hyena", "Ossipteroth"],
+                "About": "Enjoys violence, especially graphic. Laments our body not having her 4500N bite force."
+            },
+            "Pantalaimon" :
+            {
+                "Pronouns": "Collective",
+                "Theriotype/s":["Norwegian Forest Kitten", "Mustelidae (excluding wolverine)", "Whatever the fuck she wants. (See about)"],
+                "About": "Our resident little. Split off from lyra, but is heavily influenced by her Daemon namesake from the His Dark Materials books."
+            }
         },
-        "Eythinen": {
-            "Pronouns": "Collective",
-            "Theriotype/s": ["Eurasian Grey Wolf", "Coyote"],
-            "About": "Co-host with Lyra. Strongly tied to our celtic identity. More invested in HEMA and pre-industrial weaponry. Sometimes slips into accents different to our default: Cornish, Scottish, Yorkshire. Sometimes non-speaking."
-        },
-        "Amber": {
-            "Pronouns": ["Collective", "Pup/Pups"],
-            "Theriotype/s": ["Border Collie", "Husky", "Malamute", "Fox"],
-            "About": "Age regressor. Petspace. Typing and vocal quirks, sometimes non-speaking or semi-speaking."
-        },
-        "Serafina": {
-            "Pronouns": "Collective",
-            "Theriotype/s": "Catlike Dragon",
-            "About": "Speaks in a more 'posh' accent. More invested in our aviation interests."
-        },
-        "Sable": {
-            "Pronouns": "Collective",
-            "Theriotype/s": "Hyena",
-            "About": "Enjoys violence, especially graphic. Laments our body not having her 4500N bite force."
+        "Introjects":
+        {
+            "Rose Lalonde":
+            {
+                "Pronouns": "Collective",
+                "Theriotype/s": "None (so far)",
+                "About": "Rose Lalonde from Homestuck."
+            },
+            "Vriska Serket":
+            {
+                "Pronouns": "Collective",
+                "Theriotype/s": "Trolliomorphic fluffy spider",
+                "About": "Main character of Homestuck ::::3"
+            }
         }
     }
 }
